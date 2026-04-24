@@ -1,3 +1,3 @@
-const BASE_URL = "https://student-management-7nocfgkj1-sharayu-borudes-projects.vercel.app";
+const BASE_URL = "/api";
 
 export default BASE_URL;

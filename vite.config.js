@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://student-management-7nocfgkj1-sharayu-borudes-projects.vercel.app',
+        target: 'https://student-management-be-mu.vercel.app',
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/api/, ''),
       },
